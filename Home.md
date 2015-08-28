@@ -10,6 +10,6 @@ procedure
   - mysql run via official mysql image
 - `docker-compose up`
 
-on other environment
+other environment
 - clone the repo
 - run `docker-compose up`
